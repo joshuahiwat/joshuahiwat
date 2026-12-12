@@ -3,7 +3,7 @@
 <div align="center">
 
 <a href="https://github.com/joshuahiwat">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=FF2D20&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Joshua+%F0%9F%91%8B;Full-stack+developer+from+Rotterdam;Building+EDUos%3A+scheduling+for+schools;Laravel+%C2%B7+Livewire+%C2%B7+Vue+%C2%B7+TypeScript" alt="Hi, I'm Joshua: full-stack developer from Rotterdam" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3200&pause=900&color=FF2D20&center=true&vCenter=true&width=640&lines=Hi%2C+I'm+Joshua+%F0%9F%91%8B;Back-end+developer+from+Rotterdam;Building+EDUos%3A+scheduling+for+schools;Laravel+%C2%B7+Livewire+%C2%B7+Vue+%C2%B7+TypeScript" alt="Hi, I'm Joshua: back-end developer from Rotterdam" />
 </a>
 
 <p><em>Big things are built with creative minds.</em></p>
